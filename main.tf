@@ -4,5 +4,6 @@ resource "azurerm_resource_group" "demo" {
 
   tags = {
     environment = "learning"
+    owner       = "platform-team"
   }
 }
