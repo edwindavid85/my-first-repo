@@ -3,7 +3,7 @@ resource "azurerm_resource_group" "demo" {
   location = "australiaeast"
 
   tags = {
-    environment = "learning"
+    environment = "lab"
     owner       = "platform-team"
     cost_centre = "cc-1234"
   }
