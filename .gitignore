@@ -1,0 +1,9 @@
+# Terraform's working folder: downloaded providers, never commit it
+.terraform/
+
+# State files can contain secrets: keep state in a remote backend, not in Git
+*.tfstate
+*.tfstate.*
+
+# Variable files often hold secrets
+*.tfvars
